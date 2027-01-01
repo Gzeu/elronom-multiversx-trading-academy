@@ -8,7 +8,7 @@ on:
 
 jobs:
   update-mvx-dependencies:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -86,7 +86,7 @@ jobs:
           delete-branch: true
 
   check-mvx-network:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Check MultiversX Mainnet Status
         run: |
